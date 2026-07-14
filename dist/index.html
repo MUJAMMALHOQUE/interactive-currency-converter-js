@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modular Currency Converter</title>
+</head>
+<body>
+  <div class="converter-box">
+    <h2>Currency Converter (Webpack Demo)</h2>
+    <input type="number" id="amount" value="1" placeholder="Amount">
+    
+    <div class="select-group">
+      <select id="from-currency">
+        <option value="USD" selected>USD</option>
+        <option value="EUR">EUR</option>
+        <option value="BDT">BDT</option>
+        <option value="JPY">JPY</option>
+      </select>
+      <span>to</span>
+      <select id="to-currency">
+        <option value="BDT" selected>BDT</option>
+        <option value="USD">USD</option>
+        <option value="EUR">EUR</option>
+        <option value="JPY">JPY</option>
+      </select>
+    </div>
+
+    <button id="convert-btn">Convert</button>
+    
+    <h3 id="result">Result: --</h3>
+  </div>
+
+  <script src="bundle.js"></script>
+</body>
+</html>
